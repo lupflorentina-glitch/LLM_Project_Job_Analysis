@@ -1,19 +1,19 @@
 🕵️ LLM_Project_Job_Analysis – transforms job descriptions into structured data using LLMs.
 
 ⚡ Features
-Job Analysis – extracts role, company, seniority, tech stack, salary, location (remote/on-site)
-Raw Extraction – structured output from job description (RawExtractor)
-Strategic Advice – career insights and negotiation tips (StrategicAdvice)
-Red Flags Detection – highlights potential issues in job posts
-Multi-Agent Pipeline – Extractor -> Validator -> Counselor
-Batch Processing – analyze multiple job URLs at once
+- Job Analysis – extracts role, company, seniority, tech stack, salary, location (remote/on-site)
+- Raw Extraction – structured output from job description (RawExtractor)
+- Strategic Advice – career insights and negotiation tips (StrategicAdvice)
+- Red Flags Detection – highlights potential issues in job posts
+- Multi-Agent Pipeline – Extractor -> Validator -> Counselor
+- Batch Processing – analyze multiple job URLs at once
 
 🏗️ Tech Stack
-Python 3.11
-Pydantic v2 for data validation & parsing
-Streamlit for UI
-BeautifulSoup + Requests for web scraping
-Groq + Instructor for LLM integration
+- Python 3.11
+- Pydantic v2 for data validation & parsing
+- Streamlit for UI
+- BeautifulSoup + Requests for web scraping
+- Groq + Instructor for LLM integration
 
 ⚙️ Usage
 1. Clone repo & install dependencies:
