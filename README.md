@@ -12,8 +12,7 @@
 - Python 3.11
 - Pydantic v2 for data validation & parsing
 - Streamlit for UI
-- BeautifulSoup + Requests for web scraping
-- Groq + Instructor for LLM integration
+- Groq
 
 ⚙️ Usage
 1. Clone repo & install dependencies:
