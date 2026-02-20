@@ -18,9 +18,9 @@ Groq + Instructor for LLM integration
 
 ⚙️ Usage
 1. Clone repo & install dependencies:
-  - git clone https://github.com/<username>/LLM_Project_Job_Analysis.git
-  - cd LLM_Project_Job_Analysis
-  - pip install -r requirements.txt
+    - git clone https://github.com/<username>/LLM_Project_Job_Analysis.git
+    - cd LLM_Project_Job_Analysis
+    - pip install -r requirements.txt
 2. Create a .env file locally:
    GROQ_API_KEY=<your_api_key>
 3. Run Streamlit:
