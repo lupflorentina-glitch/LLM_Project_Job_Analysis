@@ -1,5 +1,4 @@
-🕵️ LLM_Project_Job_Analysis
-GenAI Job Analysis Tool – transforms job descriptions into structured data using LLMs.
+🕵️ LLM_Project_Job_Analysis – transforms job descriptions into structured data using LLMs.
 
 ⚡ Features
 Job Analysis – extracts role, company, seniority, tech stack, salary, location (remote/on-site)
