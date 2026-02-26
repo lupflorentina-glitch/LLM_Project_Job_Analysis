@@ -46,8 +46,8 @@ class GroqAIProvider(AIProvider):
                     "role": "system",
                     "content": (
                         "Ești un Extractor strict."
-                        " Extrage date brute din job description. "
-                        "Reguli pentru location.is_remote:"
+                        "Extrage date brute din job description. "
+                         "Reguli pentru location.is_remote:"
                             "- Dacă apare 'remote', 'full remote', 'work from home', 'WFH', 'remote friendly', setează is_remote=True."
                             "- Dacă apare 'hybrid', setează is_remote=True."
                             "- Dacă apare clar 'on-site only', setează is_remote=False."
@@ -85,7 +85,7 @@ class GroqAIProvider(AIProvider):
             temperature = 0.7,
             
         )
-    
+     
     # Validator
     def validator(self, text: str, raw: RawExtractor) -> str:
         result = self.client.chat.completions.create(

@@ -66,9 +66,8 @@ class JobAnalysis(BaseModel):
     seniority: Literal["Intern", "Junior", "Mid", "Senior", "Lead", "Architect"] = Field(..., description="Nivelul de experiență dedus")
     match_score: int = Field(..., ge=0, le=100, description="Scor 0-100: Calitatea descrierii jobului")
     tech_stack: List[str] = Field(..., description="Listă cu tehnologii specifice (ex: Python, AWS, React)")
-    red_flags: List[str] = Field(..., description="Lista de semnale de alarmă (toxicitate, stres, vaguitate)")
     summary: str = Field(..., description="Un rezumat scurt al rolului (max 2 fraze) în limba română")
-    red_flags: List[RedFlag] = Field(..., description="Nivelul general de risc al jobului")
+    red_flags: List[RedFlag] = Field(..., description="Lista de semnale de alarmă (toxicitate, stres, vaguitate)")
     salary: SalaryRange = Field(..., description="Intervalul salarial asociat jobului")
     location: Location = Field(..., description="Orașul, Țara unde este poziția")
 
